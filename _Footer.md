@@ -1,0 +1,1 @@
+Early community draft by Darryl Munro, Digital Leadership Academy. This wiki explains; the [repository](https://github.com/Digital-Leadership-Academy/daz-method) holds current method rules and templates. Use fictional examples in public contributions.
